@@ -1,0 +1,63 @@
+﻿@model IEnumerable<ZooProject.Models.Animal>;
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>DisplayTop2</title>
+    <link href="~/css/DisplayTop2.css" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <h1>Welcome To "Animal Crossing" Zoo!</h1>
+    </header>
+    <main>
+        @*Section for the navigation bar and the filter by category*@
+        <section>
+            <nav class="main-nav">
+                <a asp-action="DisplayAll">Catalog</a>
+                <b> | </b>
+                <a asp-controller="Management" asp-action="DisplayAnimals">Admin</a>
+            </nav>
+        </section>
+        <h2>Here are our most popular animals:</h2>
+        @*Section for the display for each animal*@
+        <section class="flex-container">
+            @foreach (var item in Model)
+            {
+                <div class="box flex-item">
+                    <h3>@Html.DisplayFor(model => item.Name)</h3>
+                    <img src="@Url.Content(item.ImgSource)" alt="@Html.DisplayFor(model => item.Name) Image" />
+                    <div class="comments">
+                        <div>Comments: <span>@item.Comments?.Count</span></div>
+                    </div>
+                </div>
+            }
+        </section>
+    </main>
+    <footer >
+        <section class="about-us">
+            <h3 style="color: black;">About Us</h3>
+            <p style="color: white; padding:30px;">
+                "Animal Crossing" Zoo is dedicated to protecting wildlife and providing an
+                enjoyable experience for our visitors. We care about animals and
+                our community.Our mission is to foster a deeper connection between humans
+                and wildlife through education, conservation, and responsible management.
+                Join us in celebrating the beauty of nature and supporting efforts to preserve our planet’s incredible biodiversity.
+            </p>
+        </section>
+
+        <section class="contact-us">
+            <h3 style="color: black;">Contact Us</h3>
+            <p style="color: white;">Email: support@animalcrossing.com</p>
+            <p style="color: white;">Phone: +95 9 680 866 912 </p>
+            <p style="color: white;" >Address: NayPyiTaw, Myanmar</p>
+        </section>
+    </footer>
+
+</body>
+</html>

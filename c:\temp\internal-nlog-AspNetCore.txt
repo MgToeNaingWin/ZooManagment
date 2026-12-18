@@ -1,0 +1,175 @@
+2025-08-25 20:02:48.1316 Info Message Template Auto Format enabled
+2025-08-25 20:02:48.1451 Info Loading assembly: NLog.Web.AspNetCore
+2025-08-25 20:02:48.1536 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-25 20:02:48.1970 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-08-25 20:02:48.2006 Info Configuration initialized.
+2025-08-25 20:02:48.2083 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-08-25 20:02:48.2083 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-08-25 20:03:00.7983 Info Message Template Auto Format enabled
+2025-08-25 20:03:00.8095 Info Loading assembly: NLog.Web.AspNetCore
+2025-08-25 20:03:00.8180 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-25 20:03:00.8601 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-08-25 20:03:00.8635 Info Configuration initialized.
+2025-08-25 20:03:00.8709 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-08-25 20:03:00.8709 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-08-25 20:08:12.3654 Info Message Template Auto Format enabled
+2025-08-25 20:08:12.3777 Info Loading assembly: NLog.Web.AspNetCore
+2025-08-25 20:08:12.3874 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-25 20:08:12.4313 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-08-25 20:08:12.4349 Info Configuration initialized.
+2025-08-25 20:08:12.4426 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-08-25 20:08:12.4428 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-08-25 20:15:32.6608 Info Message Template Auto Format enabled
+2025-08-25 20:15:32.6734 Info Loading assembly: NLog.Web.AspNetCore
+2025-08-25 20:15:32.6826 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-25 20:15:32.7253 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-08-25 20:15:32.7288 Info Configuration initialized.
+2025-08-25 20:15:32.7362 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-08-25 20:15:32.7362 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-08-25 20:22:19.8251 Info Message Template Auto Format enabled
+2025-08-25 20:22:19.8366 Info Loading assembly: NLog.Web.AspNetCore
+2025-08-25 20:22:19.8454 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-25 20:22:19.8905 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-08-25 20:22:19.8937 Info Configuration initialized.
+2025-08-25 20:22:19.9008 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-08-25 20:22:19.9010 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 16:32:01.3610 Info Message Template Auto Format enabled
+2025-09-15 16:32:01.3725 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-15 16:32:01.3814 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-15 16:32:01.4106 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 16:32:01.4142 Info Configuration initialized.
+2025-09-15 16:32:01.4221 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-15 16:32:01.4221 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 16:50:42.5244 Info Message Template Auto Format enabled
+2025-09-15 16:50:42.5356 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-15 16:50:42.5443 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-15 16:50:42.5713 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 16:50:42.5745 Info Configuration initialized.
+2025-09-15 16:50:42.5819 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-15 16:50:42.5819 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 16:53:25.7475 Info Message Template Auto Format enabled
+2025-09-15 16:53:25.7597 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-15 16:53:25.7696 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-15 16:53:25.7988 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 16:53:25.8024 Info Configuration initialized.
+2025-09-15 16:53:25.8101 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-15 16:53:25.8101 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 16:54:12.4243 Info Message Template Auto Format enabled
+2025-09-15 16:54:12.4363 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-15 16:54:12.4455 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-15 16:54:12.4744 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 16:54:12.4782 Info Configuration initialized.
+2025-09-15 16:54:12.4881 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-15 16:54:12.4883 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 16:56:47.2014 Info Message Template Auto Format enabled
+2025-09-15 16:56:47.2132 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-15 16:56:47.2223 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-15 16:56:47.2498 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 16:56:47.2533 Info Configuration initialized.
+2025-09-15 16:56:47.2605 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-15 16:56:47.2605 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 17:00:01.9540 Info Message Template Auto Format enabled
+2025-09-15 17:00:01.9655 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-15 17:00:01.9746 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-15 17:00:02.0037 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 17:00:02.0070 Info Configuration initialized.
+2025-09-15 17:00:02.0143 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-15 17:00:02.0143 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 17:02:06.8913 Info Message Template Auto Format enabled
+2025-09-15 17:02:06.9034 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-15 17:02:06.9146 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-15 17:02:06.9425 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 17:02:06.9462 Info Configuration initialized.
+2025-09-15 17:02:06.9543 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-15 17:02:06.9545 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 17:05:24.7944 Info Message Template Auto Format enabled
+2025-09-15 17:05:24.8063 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-15 17:05:24.8160 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-15 17:05:24.8430 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 17:05:24.8467 Info Configuration initialized.
+2025-09-15 17:05:24.8542 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-15 17:05:24.8542 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 17:06:26.0597 Info Message Template Auto Format enabled
+2025-09-15 17:06:26.0709 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-15 17:06:26.0799 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-15 17:06:26.1059 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-15 17:06:26.1093 Info Configuration initialized.
+2025-09-15 17:06:26.1167 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-15 17:06:26.1167 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 18:32:16.1907 Info Message Template Auto Format enabled
+2025-09-17 18:32:16.2022 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-17 18:32:16.2112 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-17 18:32:16.2387 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 18:32:16.2420 Info Configuration initialized.
+2025-09-17 18:32:16.2498 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-17 18:32:16.2498 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:21:09.2807 Info Message Template Auto Format enabled
+2025-09-17 20:21:09.2926 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-17 20:21:09.3021 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-17 20:21:09.3283 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:21:09.3319 Info Configuration initialized.
+2025-09-17 20:21:09.3397 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-17 20:21:09.3397 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:21:54.0762 Info Message Template Auto Format enabled
+2025-09-17 20:21:54.0876 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-17 20:21:54.0966 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-17 20:21:54.1219 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:21:54.1255 Info Configuration initialized.
+2025-09-17 20:21:54.1349 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-17 20:21:54.1349 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:22:37.8028 Info Message Template Auto Format enabled
+2025-09-17 20:22:37.8139 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-17 20:22:37.8223 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-17 20:22:37.8472 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:22:37.8505 Info Configuration initialized.
+2025-09-17 20:22:37.8593 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-17 20:22:37.8593 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:23:30.5570 Info Message Template Auto Format enabled
+2025-09-17 20:23:30.5679 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-17 20:23:30.5765 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-17 20:23:30.6112 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:23:30.6145 Info Configuration initialized.
+2025-09-17 20:23:30.6218 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-17 20:23:30.6218 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:25:32.4042 Info Message Template Auto Format enabled
+2025-09-17 20:25:32.4154 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-17 20:25:32.4241 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-17 20:25:32.4491 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:25:32.4526 Info Configuration initialized.
+2025-09-17 20:25:32.4597 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-17 20:25:32.4597 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:27:59.4049 Info Message Template Auto Format enabled
+2025-09-17 20:27:59.4157 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-17 20:27:59.4241 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-17 20:27:59.4485 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:27:59.4517 Info Configuration initialized.
+2025-09-17 20:27:59.4589 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-17 20:27:59.4589 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:35:03.0768 Info Message Template Auto Format enabled
+2025-09-17 20:35:03.0887 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-17 20:35:03.0982 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-17 20:35:03.1247 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 20:35:03.1285 Info Configuration initialized.
+2025-09-17 20:35:03.1362 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-17 20:35:03.1362 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 21:49:56.3406 Info Message Template Auto Format enabled
+2025-09-17 21:49:56.3525 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-17 21:49:56.3619 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-17 21:49:56.3881 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-17 21:49:56.3918 Info Configuration initialized.
+2025-09-17 21:49:56.3989 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-17 21:49:56.3989 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-18 09:04:43.1701 Info Message Template Auto Format enabled
+2025-09-18 09:04:43.1817 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-18 09:04:43.1912 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-18 09:04:43.2206 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-18 09:04:43.2241 Info Configuration initialized.
+2025-09-18 09:04:43.2339 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-18 09:04:43.2341 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-18 09:58:04.3306 Info Message Template Auto Format enabled
+2025-09-18 09:58:04.3465 Info Loading assembly: NLog.Web.AspNetCore
+2025-09-18 09:58:04.3548 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-09-18 09:58:04.3798 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
+2025-09-18 09:58:04.3831 Info Configuration initialized.
+2025-09-18 09:58:04.3903 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.1.1.1522. Product version: 5.1.1+b1175f1ad0ce4a4a9d1f4b61538202071d7be513. GlobalAssemblyCache: False
+2025-09-18 09:58:04.3903 Info Validating config: TargetNames=allfile, ConfigItems=26, FilePath=/Users/toenaingwin/Downloads/Zoo-Project-main/ZooProject/bin/Debug/net7.0/NLog.config
